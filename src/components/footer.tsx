@@ -1,23 +1,25 @@
 import { Footer, FooterColumn, FooterLink } from "reend-components";
 import { LanguageToggle } from "./language_toggle";
+import { useTranslation } from "react-i18next";
 
 export default function FooterComponent() {
+    const { t } = useTranslation();
     return (<Footer
         brand="DAVID WESCH Portfolio"
         tagline="v1.0.0 · MIT License"
         copyright="© 2026 David Wesch. All rights reserved."
     >
-        <FooterColumn title="Social Media">
+        <FooterColumn title={t("footer-columns.social_media")}>
             <FooterLink href="#" external>Discord</FooterLink>
             <FooterLink href="#" external>GitHub</FooterLink>
             <FooterLink href="#" external>Twitter</FooterLink>
         </FooterColumn>
-        <FooterColumn title="Legal">
-            <FooterLink href="/privacy-policy">Privacy Policy</FooterLink>
-            <FooterLink href="/legal-notice">Terms of Service</FooterLink>
+        <FooterColumn title={t("footer-columns.legal")}>
+            <FooterLink href="/privacy-policy">{t("pages.privacy_policy")}</FooterLink>
+            <FooterLink href="/legal-notice">{t("pages.legal_notice")}</FooterLink>
             <FooterLink href="#">MIT License</FooterLink>
         </FooterColumn>
-        <FooterColumn title="Language">
+        <FooterColumn title={t("footer-columns.language")}>
             <LanguageToggle></LanguageToggle>
         </FooterColumn>
     </Footer>);

@@ -1,9 +1,46 @@
 {
+    "pages": {
+        "home": "Home",
+        "privacy_policy": "Privacy Policy",
+        "legal_notice": "Legal Notice"
+    },
+    "footer-columns": {
+        "social_media": "Social Media",
+        "legal": "Legal",
+        "language": "Language"
+    },
     "home": {
         "header": {
             "label": "Open for work",
             "subtitle": "Mobile App Developer | Full Stack Developer",
             "button": "Get in touch"
         }
+    },
+    "privacy_policy": {
+        "policyUpdated": "Last updated: December 2026",
+        "responsibleTitle": "1. Responsible",
+        "responsibleText": "The data processing on this website is carried out by David Ernestus Wesch, Wiesenweg 9, 69250 Schönau, Germany, info@davidwesch.de.",
+        "generalTitle": "2. General Information",
+        "generalText": "This website is a personal portfolio. There are no user accounts, contact forms, comment functions or other input fields. I therefore do not collect personal data from you directly. Data is only processed in the scope described below.",
+        "hostingTitle": "3. Hosting and Server Logs (Cloudflare)",
+        "hostingText": "Diese Website wird über Cloudflare (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA) gehostet und ausgeliefert. Beim Besuch der Website überträgt Ihr Browser automatisch technische Daten an die Server von Cloudflare, unter anderem Ihre IP-Adresse, das Datum und die Uhrzeit des Zugriffs, die angeforderte Seite sowie Browser- und Geräteinformationen. Diese Verarbeitung ist technisch notwendig, damit die Website sicher und zuverlässig ausgeliefert werden kann.\n\nRechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und effizienten Betrieb der Website).\n\nDaten können in die USA übertragen werden. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert, und ich habe mit Cloudflare eine Vereinbarung zur Auftragsverarbeitung abgeschlossen. Weitere Informationen: https://www.cloudflare.com/privacypolicy/",
+        "analyticsTitle": "4. Webanalyse (Cloudflare Web Analytics)",
+        "analyticsText": "Ich nutze Cloudflare Web Analytics, um zu verstehen, wie viele Personen die Website besuchen und wie sie funktioniert. Nach Angaben von Cloudflare funktioniert dieser Dienst ohne Cookies und ohne Speicherung von Informationen auf Ihrem Gerät und verfolgt keine einzelnen Besucher über Websites hinweg oder baut Profile auf. Ausgewertet werden nur aggregierte Statistiken wie aufgerufene Seiten, Referrer, Land, Browser- und Gerätetyp sowie Leistungsdaten.\n\nRechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Verbesserung und Sicherung der Website).\n\nSie können dieser Verarbeitung jederzeit widersprechen (siehe Abschnitt 6).",
+        "linksTitle": "5. Links zu externen Websites",
+        "linksText": "Diese Website verlinkt auf meine Profile auf GitHub, LinkedIn, Instagram und X (Twitter). Es handelt sich um einfache Links. Es werden keine Daten an diese Anbieter übertragen, bis Sie auf einen Link klicken. Danach gilt die jeweilige Datenschutzrichtlinie des Anbieters.",
+        "rightsTitle": "6. Ihre Rechte",
+        "rightsText": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch gegen die Verarbeitung aufgrund berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie diese Rechte ausüben möchten, kontaktieren Sie mich unter info@davidwesch.de.",
+        "complaintTitle": "7. Beschwerderecht",
+        "complaintText": "Sie haben das Recht, sich bei einer zuständigen Datenschutzbehörde zu beschweren. Die für mich zuständige Behörde ist die Landesbeauftragte bzw. der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg, Lautenschlagerstraße 20, 70173 Stuttgart, Deutschland.",
+        "changesTitle": "8. Änderungen",
+        "changesText": "Ich kann diese Richtlinie aktualisieren, wenn sich die Website oder die rechtlichen Rahmenbedingungen ändern."
+    },
+    "legal_notice": {
+        "noticeUpdated": "Last updated: December 2026",
+        "body": "According to the rules of § 5 Digital Services Act (DDG).",
+        "responsibleTitle": "Responsible",
+        "responsibleNameLabel": "Name",
+        "responsibleAddressLabel": "Address",
+        "responsibleEmailLabel": "E-Mail"
     }
 }

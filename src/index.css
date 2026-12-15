@@ -19,3 +19,25 @@ h5,
 h6 {
   font-family: var(--font-display);
 }
+
+@layer base {
+  h1 {
+    @apply font-display text-6xl font-black uppercase tracking-tight text-foreground mb-4;
+  }
+
+  h2 {
+    @apply mt-6 font-display text-2xl font-bold tracking-tight text-foreground;
+  }
+
+  h3 {
+    @apply mt-4 font-display text-base font-bold tracking-tight text-foreground;
+  }
+
+  .body-text {
+    @apply text-sm text-muted-foreground leading-relaxed mb-4;
+  }
+
+  .badge-text {
+    @apply font-display text-xs tracking-[0.3em] text-primary uppercase;
+  }
+}
