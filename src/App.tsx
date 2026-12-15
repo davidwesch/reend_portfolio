@@ -1,3 +1,4 @@
+import './index.css'
 import { Code2, Cpu, Globe } from "lucide-react";
 import {
   GlitchText,
@@ -6,11 +7,12 @@ import {
   TacticalBadge,
   ScanDivider,
   HoloCard,
+  Button,
 } from "reend-components";
 
 export default function App() {
   return (
-    <HUDOverlay systemLabel="PORTFOLIO::ONLINE">
+    <div className=".bg-grid-pattern">
       <main className="mx-auto max-w-4xl space-y-10 px-6 py-16">
         <header className="space-y-3">
           <h1 className="text-5xl font-bold">
@@ -32,6 +34,6 @@ export default function App() {
           <HoloCard title="Project Three" subtitle="Short description" icon={Globe} />
         </div>
       </main>
-    </HUDOverlay>
+    </div>
   );
 }

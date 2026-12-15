@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "framework": "vite",
+  "typescript": true,
+  "outputDir": "components/ui",
+  "cssVariables": true,
+  "tailwindConfig": "tailwind.config.ts"
+}
