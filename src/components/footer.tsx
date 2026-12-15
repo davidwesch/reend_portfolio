@@ -1,4 +1,5 @@
 import { Footer, FooterColumn, FooterLink } from "reend-components";
+import { LanguageToggle } from "./language_toggle";
 
 export default function FooterComponent() {
     return (<Footer
@@ -15,6 +16,9 @@ export default function FooterComponent() {
             <FooterLink href="/privacy-policy">Privacy Policy</FooterLink>
             <FooterLink href="/legal-notice">Terms of Service</FooterLink>
             <FooterLink href="#">MIT License</FooterLink>
+        </FooterColumn>
+        <FooterColumn title="Language">
+            <LanguageToggle></LanguageToggle>
         </FooterColumn>
     </Footer>);
 }

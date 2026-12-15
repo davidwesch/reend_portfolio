@@ -3,6 +3,7 @@ import './index.css'
 import HomePage from './pages/homepage';
 import PrivacyPolicyPage from './pages/privacy_policy';
 import LegalNoticePage from './pages/legal_notice';
+import "./i18n"; // Import the i18n configuration
 
 export default function App() {
   return (
