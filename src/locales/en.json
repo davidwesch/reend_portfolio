@@ -15,6 +15,30 @@
             "label": "Open for work",
             "subtitle": "Mobile App Developer | Full Stack Developer",
             "button": "Get in touch"
+        },
+        "projects": {
+            "title": "Projects",
+            "active_label": "Active",
+            "deep_node_analysis": {
+                "state": "Planned",
+                "title": "Deep Node Analysis",
+                "description": "A mobile app that allows users to analyze and visualize the structure of nodes in a network."
+            },
+            "vocab_scroller": {
+                "state": "In Testing",
+                "title": "Vocab Scroller",
+                "description": "A mobile app that facilitates vocabulary learning through an interactive scrolling experience."
+            },
+            "home_server": {
+                "state": "Running Internally",
+                "title": "Home Server",
+                "description": "A home server project that provides various services and applications for personal use."
+            },
+            "ibd_food_scanner": {
+                "state": "In Development",
+                "title": "IBD Food Scanner",
+                "description": "A mobile app that helps people with inflammatory bowel diseases identify suitable foods."
+            }
         }
     },
     "privacy_policy": {
