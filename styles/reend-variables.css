@@ -291,7 +291,7 @@
 
   /* ═══ BACKGROUND DECORATIONS ═══ */
   --bg-grid-size: 60px;
-  --bg-grid-color: rgba(255, 255, 255, 0.03);
+  --bg-grid-color: rgba(255, 255, 255, 0.06);
   --bg-glow-primary: radial-gradient(
     ellipse 80% 50% at 50% 0%,
     hsl(var(--primary) / 0.12) 0%,
