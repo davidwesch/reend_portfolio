@@ -10,9 +10,10 @@ export default function FooterComponent() {
         copyright="© 2026 David Wesch. All rights reserved."
     >
         <FooterColumn title={t("footer-columns.social_media")}>
-            <FooterLink href="#" external>Discord</FooterLink>
-            <FooterLink href="#" external>GitHub</FooterLink>
-            <FooterLink href="#" external>Twitter</FooterLink>
+            <FooterLink href="https://www.linkedin.com/in/david-wesch/" external>LinkedIn</FooterLink>
+            <FooterLink href="https://github.com/davidwesch" external>GitHub</FooterLink>
+            <FooterLink href="https://x.com/DavidEWesch" external>Twitter</FooterLink>
+            <FooterLink href="https://www.instagram.com/davidewesch/" external>Instagram</FooterLink>
         </FooterColumn>
         <FooterColumn title={t("footer-columns.legal")}>
             <FooterLink href="/privacy-policy">{t("pages.privacy_policy")}</FooterLink>
