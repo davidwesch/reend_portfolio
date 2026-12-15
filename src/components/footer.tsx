@@ -17,7 +17,7 @@ export default function FooterComponent() {
         <FooterColumn title={t("footer-columns.legal")}>
             <FooterLink href="/privacy-policy">{t("pages.privacy_policy")}</FooterLink>
             <FooterLink href="/legal-notice">{t("pages.legal_notice")}</FooterLink>
-            <FooterLink href="#">MIT License</FooterLink>
+            <FooterLink href="/license">{t("pages.license")}</FooterLink>
         </FooterColumn>
         <FooterColumn title={t("footer-columns.language")}>
             <LanguageToggle></LanguageToggle>
