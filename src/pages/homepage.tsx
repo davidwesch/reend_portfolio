@@ -4,11 +4,12 @@ import FooterComponent from "../components/footer";
 
 export default function HomePage() {
     return (
-        <div>
-            <HeroSection></HeroSection>
-
-            <ProjectsSection></ProjectsSection>
-
-            <FooterComponent></FooterComponent>
-        </div>);
+        <div className="relative min-h-screen w-full overflow-x-hidden">
+            <main className="relative z-0">
+                <HeroSection />
+                <ProjectsSection />
+                <FooterComponent />
+            </main>
+        </div>
+    );
 }

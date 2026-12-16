@@ -10,8 +10,8 @@ export default function LicensePage() {
                 <HomeButton></HomeButton>
                 <h1>{t("pages.license")}</h1>
                 <pre className="whitespace-pre-wrap">{t("license.body")}</pre>
-                <FooterComponent></FooterComponent>
             </div>
+            <FooterComponent></FooterComponent>
         </div>
     );
 }
