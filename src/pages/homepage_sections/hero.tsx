@@ -1,4 +1,6 @@
+import { Mail } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { LinkCard } from "reend-components";
 
 export default function HeroSection() {
     const { t } = useTranslation();
@@ -16,9 +18,12 @@ export default function HeroSection() {
                 <p className="text-lg text-muted-foreground max-w-xl mb-8">
                     {t('home.header.subtitle')}
                 </p>
-                <button className="bg-primary text-primary-foreground px-8 py-3 font-display font-bold uppercase tracking-[0.1em]">
-                    {t('home.header.button')} ◆
-                </button>
+                <LinkCard
+                    title={t('home.header.contact_button')}
+                    icon={<span className="text-primary"><Mail></Mail></span>}
+                    href="mailto:info@davidwesch.de"
+                    className="max-w-96"
+                />
             </div>
         </section>
     );
