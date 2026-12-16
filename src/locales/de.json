@@ -39,6 +39,19 @@
                 "title": "IBD Food Scanner",
                 "description": "Eine mobile App, die Menschen mit entzündlichen Darmerkrankungen hilft, geeignete Lebensmittel zu identifizieren."
             }
+        },
+        "skills": {
+            "title": "Fähigkeiten",
+            "english": "Englisch"
+        },
+        "info": {
+            "title": "Info",
+            "name_label": "Name",
+            "age_label": "Alter",
+            "location_label": "Ort",
+            "email_label": "E-Mail",
+            "age_unit": "Jahre",
+            "location_value": "Deutschland, Heidelberg"
         }
     },
     "privacy_policy": {

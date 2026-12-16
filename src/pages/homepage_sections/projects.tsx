@@ -5,8 +5,8 @@ export default function ProjectsSection() {
     const { t } = useTranslation();
     return (
         <section className="bg-grid-pattern">
-            <div className="container mx-auto px-6 py-12">
-                <h1>{t("home.projects.title")}</h1>
+            <div className="section-container">
+                <h2>{t("home.projects.title")}</h2>
                 <ScanDivider className="m-8" label={t("home.projects.active_label")}></ScanDivider>
                 <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                     <ProjectCard project="home_server" />

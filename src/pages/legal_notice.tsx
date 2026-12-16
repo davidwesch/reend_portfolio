@@ -13,12 +13,12 @@ export default function LegalNoticePage() {
                 <p className="badge-text">{t("legal_notice.noticeUpdated")}</p>
                 <h1>{t("pages.legal_notice")}</h1>
                 <p className={pClassName}>{t("legal_notice.body")}</p>
-                <h2>{t("legal_notice.responsibleTitle")}</h2>
-                <h3>{t("legal_notice.responsibleNameLabel")}</h3>
+                <h3>{t("legal_notice.responsibleTitle")}</h3>
+                <h4>{t("legal_notice.responsibleNameLabel")}</h4>
                 <p className={pClassName}>David Ernestus Wesch</p>
-                <h3>{t("legal_notice.responsibleAddressLabel")}</h3>
+                <h4>{t("legal_notice.responsibleAddressLabel")}</h4>
                 <p className={pClassName}>Wiesenweg 9, 69250 Schönau, Deutschland</p>
-                <h3>{t("legal_notice.responsibleEmailLabel")}</h3>
+                <h4>{t("legal_notice.responsibleEmailLabel")}</h4>
                 <p className={pClassName}>info@davidwesch.de</p>
             </div >
             <FooterComponent></FooterComponent>
