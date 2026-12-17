@@ -52,6 +52,26 @@
             "email_label": "E-Mail",
             "age_unit": "Jahre",
             "location_value": "Deutschland, Heidelberg"
+        },
+        "history": {
+            "title": "Lebenslauf",
+            "description": "Von der Realschule, über das Technische Gymnasium, bis hin zu meiner Arbeit bei Rehatec GmbH und einem chinesischen Sprachkurs in Shanghai. Obwohl mir immer wieder Steine in den Weg gelegt wurden, habe ich immer das Ziel verfolgt irgendwann Programmierer zu werden.",
+            "middle_school": {
+                "title": "Realschule",
+                "description": "Ich absolvierte die Freiherr-vom-Stein-Realschule in Neckarsteinach mit einem 1,8 Schnitt."
+            },
+            "high_school": {
+                "title": "Teschnisches Gymnasium",
+                "description": "Ich besuchte die Carl-Bosch-Schule in Heidelberg und schloss mit einem 2,4 Schnitt und einem Schwerpunkt auf Informationstechnik ab."
+            },
+            "rehatec": {
+                "title": "Rehatec GmbH",
+                "description": "Ich habe bei Rehatec GmbH mehrere programmier Projekte als Minijobler durchgesetzt. Zum Beispiel ETL Pipelines, Full Stack Webanwendungen für interne Prozesse und ein mobile App für die Qualitätskontrolle."
+            },
+            "language_course": {
+                "title": "Chinesischer Sprachkurs",
+                "description": "Ein chinesischer Sprachkurs zum lesen, sprechen und schreiben von Mandarin. Dieser Kurs findet in der Tongji Universität in Shanghai vor Ort statt."
+            }
         }
     },
     "privacy_policy": {

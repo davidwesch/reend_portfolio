@@ -21,8 +21,7 @@ export default function SkillsSection() {
     const valueClassName = "text-foreground text-base font-semibold col-span-2 mb-0 p-0";
     return (
         <section className="bg-surface-0 relative">
-            <div className="absolute inset-0 bg-radial-glow"></div>
-            <div className="absolute inset-0 bg-diagonal-lines"></div>
+
             <div className="section-container">
                 <div className="flex min-w-full flex-col md:flex-row items-center md:items-start gap-6 md:gap-12">
                     <div className="flex-1 flex flex-col items-center gap-6 justify-center">

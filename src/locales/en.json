@@ -52,6 +52,26 @@
             "email_label": "E-Mail",
             "age_unit": "years",
             "location_value": "Germany, Heidelberg"
+        },
+        "history": {
+            "title": "Resume",
+            "description": "From secondary school (Realschule) and a technical high school (Technisches Gymnasium) to my work at Rehatec GmbH and a Chinese language course in Shanghai. Despite the various obstacles I encountered along the way, I have always remained focused on my goal of becoming a programmer.",
+            "middle_school": {
+                "title": "Secondary School",
+                "description": "I graduated from the Freiherr-vom-Stein-Realschule in Neckarsteinach with a grade point average of 1.8."
+            },
+            "high_school": {
+                "title": "Technical High School",
+                "description": "I attended the Carl-Bosch-Schule in Heidelberg, graduating with a grade point average of 2.4 and a specialization in information technology."
+            },
+            "rehatec": {
+                "title": "Rehatec GmbH",
+                "description": "During my time at Rehatec GmbH, I carried out several programming projects as a part-time employee—including ETL pipelines, full-stack web applications for internal processes, and a mobile app for quality control."
+            },
+            "language_course": {
+                "title": "Chinese Language Course",
+                "description": "A Chinese language course covering reading, speaking, and writing Mandarin, held on-site at Tongji University in Shanghai."
+            }
         }
     },
     "privacy_policy": {

@@ -54,6 +54,6 @@ h6 {
   }
 
   .section-container {
-    @apply container mx-auto px-6 py-12 max-w-screen-xl;
+    @apply container mx-auto px-6 py-12 pb-24 max-w-screen-xl;
   }
 }
