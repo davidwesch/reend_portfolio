@@ -80,6 +80,10 @@
                 "title": "Chinese Language Course",
                 "description": "A Chinese language course covering reading, speaking, and writing Mandarin, held on-site at Tongji University in Shanghai."
             }
+        },
+        "stats": {
+            "title": "Statistics",
+            "description": "These are some statistics about myself. Some of them are fetched from my GitHub profile, while others are based on my personal experiences and achievements."
         }
     },
     "privacy_policy": {

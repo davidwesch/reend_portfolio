@@ -73,6 +73,14 @@
                 "title": "Chinesischer Sprachkurs",
                 "description": "Ein chinesischer Sprachkurs zum lesen, sprechen und schreiben von Mandarin. Dieser Kurs findet in der Tongji Universität in Shanghai vor Ort statt."
             }
+        },
+        "stats": {
+            "title": "Statistiken",
+            "description": "Dies sind einige Statistiken über mich. Einige davon werden von meinem GitHub Profil abgerufen, während andere auf meinen persönlichen Erfahrungen und Errungenschaften basieren.",
+            "apps": {
+                "title": "Apps",
+                "description": "So viele Apps habe ich schon programmiert, die jetzt entweder in Produktion oder in Testing sind."
+            }
         }
     },
     "privacy_policy": {
