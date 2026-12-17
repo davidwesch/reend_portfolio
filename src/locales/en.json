@@ -53,6 +53,13 @@
             "age_unit": "years",
             "location_value": "Germany, Heidelberg"
         },
+        "socials": {
+            "title": "Socials",
+            "github_label": "GitHub",
+            "linkedin_label": "LinkedIn",
+            "instagram_label": "Instagram",
+            "x_label": "X (Twitter)"
+        },
         "history": {
             "title": "Resume",
             "description": "From secondary school (Realschule) and a technical high school (Technisches Gymnasium) to my work at Rehatec GmbH and a Chinese language course in Shanghai. Despite the various obstacles I encountered along the way, I have always remained focused on my goal of becoming a programmer.",
