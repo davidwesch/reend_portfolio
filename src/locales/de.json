@@ -80,6 +80,26 @@
             "apps": {
                 "title": "Apps",
                 "description": "So viele Apps habe ich schon programmiert, die jetzt entweder in Produktion oder in Testing sind."
+            },
+            "projects": {
+                "title": "Projekte",
+                "description": "So viele öffentliche Repositories habe ich auf GitHub, die ich programmiert habe."
+            },
+            "active_years": {
+                "title": "Aktive Tage",
+                "description": "So viele Tage bin ich schon aktiv in der Programmierung tätig."
+            },
+            "uptime": {
+                "title": "Uptime",
+                "description": "So hoch ist die Uptime dieser Website, die ich programmiert habe und auf Cloudflare hoste."
+            },
+            "countries": {
+                "title": "Länder",
+                "description": "So viele Länder habe ich schon besucht."
+            },
+            "abitur": {
+                "title": "Abitur",
+                "description": "Das ist mein Abitur Schnitt, den ich an der Carl-Bosch-Schule in Heidelberg erreicht habe."
             }
         }
     },

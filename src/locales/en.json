@@ -83,7 +83,31 @@
         },
         "stats": {
             "title": "Statistics",
-            "description": "These are some statistics about myself. Some of them are fetched from my GitHub profile, while others are based on my personal experiences and achievements."
+            "description": "Here are some statistics about me. Some are retrieved from my GitHub profile, while others are based on my personal experiences and achievements.",
+            "apps": {
+                "title": "Apps",
+                "description": "The number of apps I have developed that are currently either in production or in the testing phase."
+            },
+            "projects": {
+                "title": "Projects",
+                "description": "The number of public repositories I have created on GitHub."
+            },
+            "active_years": {
+                "title": "Active Days",
+                "description": "The number of days I have been actively involved in programming."
+            },
+            "uptime": {
+                "title": "Uptime",
+                "description": "The uptime of this website, which I developed and host on Cloudflare."
+            },
+            "countries": {
+                "title": "Countries",
+                "description": "The number of countries I have visited."
+            },
+            "abitur": {
+                "title": "Abitur",
+                "description": "My final grade (Abitur GPA) achieved at the Carl-Bosch-Schule in Heidelberg."
+            }
         }
     },
     "privacy_policy": {
