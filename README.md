@@ -1,32 +1,30 @@
-# React + TypeScript + Vite
+# REEND Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+I rewrote my Portfolio website again. And again. And again. I don't know why I always do that but I have just so much fun doing it. This time I wanted to make it more interactive and more fun to use. So I decided to use React and Next.js for the frontend and TailwindCSS for the styling. I am also very very lazy so I just did it with the REEND Components library.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Subsites
+Just legal subsites. Might add more later. Might not. Who knows.
+```
+/ - Homepage
+/privacy-policy - Privacy Policy
+/legal-notice - Legal Notice
+/license - License
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## Content
+
+- Herosection with my name and a short description of what I do
+- Projects section with some of my projects
+- Resume section with a history of my life
+- Stats section with some stats about me and my work
+
+
+## Todos
+
+- [ ] Make no mistakes
+
+
+## Lincense
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
