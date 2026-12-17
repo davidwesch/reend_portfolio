@@ -1,7 +1,6 @@
 import { ArrowDown, Mail } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Button, CoordinateTag, LinkCard, RadarChart } from "reend-components";
-import type { ComponentProps } from "react";
 import { githubSocialLink, instagramSocialLink, linkedinSocialLink, twitterSocialLink } from "../../social_links";
 
 function getAgeFromBirthdate(birthDate: Date): number {

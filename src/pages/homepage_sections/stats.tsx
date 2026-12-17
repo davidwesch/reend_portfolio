@@ -1,4 +1,4 @@
-import { Calendar, Folder, Globe, GraduationCap, Shield, Smartphone, Timer } from "lucide-react";
+import { Calendar, Folder, Globe, GraduationCap, Smartphone, Timer } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { HoloCard } from "reend-components";
