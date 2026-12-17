@@ -1,6 +1,7 @@
 import { Footer, FooterColumn, FooterLink } from "reend-components";
 import { LanguageToggle } from "./language_toggle";
 import { useTranslation } from "react-i18next";
+import { githubSocialLink, instagramSocialLink, linkedinSocialLink, twitterSocialLink } from "../social_links";
 
 export default function FooterComponent() {
     const { t } = useTranslation();
@@ -10,10 +11,10 @@ export default function FooterComponent() {
         copyright="© 2026 David Wesch. All rights reserved."
     >
         <FooterColumn title={t("footer-columns.social_media")}>
-            <FooterLink href="https://www.linkedin.com/in/david-wesch/" external>LinkedIn</FooterLink>
-            <FooterLink href="https://github.com/davidwesch" external>GitHub</FooterLink>
-            <FooterLink href="https://x.com/DavidEWesch" external>Twitter</FooterLink>
-            <FooterLink href="https://www.instagram.com/davidewesch/" external>Instagram</FooterLink>
+            <FooterLink href={linkedinSocialLink} external>LinkedIn</FooterLink>
+            <FooterLink href={githubSocialLink} external>GitHub</FooterLink>
+            <FooterLink href={twitterSocialLink} external>Twitter</FooterLink>
+            <FooterLink href={instagramSocialLink} external>Instagram</FooterLink>
         </FooterColumn>
         <FooterColumn title={t("footer-columns.legal")}>
             <FooterLink href="/privacy-policy">{t("pages.privacy_policy")}</FooterLink>

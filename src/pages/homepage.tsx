@@ -1,7 +1,6 @@
 import HeroSection from "./homepage_sections/hero";
 import ProjectsSection from './homepage_sections/projects';
 import FooterComponent from "../components/footer";
-import SkillsSection from "./homepage_sections/info";
 import HistorySection from "./homepage_sections/history";
 
 export default function HomePage() {
@@ -11,7 +10,6 @@ export default function HomePage() {
                 <HeroSection />
                 <ProjectsSection />
                 <HistorySection />
-                <SkillsSection />
                 <FooterComponent />
             </main>
         </div>

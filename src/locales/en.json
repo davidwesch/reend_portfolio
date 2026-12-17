@@ -45,13 +45,14 @@
             "english": "English"
         },
         "info": {
-            "title": "Info",
-            "name_label": "Name",
             "age_label": "Age",
             "location_label": "Location",
             "email_label": "E-Mail",
+            "education_label": "Education",
+            "education_value": "A-Levels",
+            "lang_label": "Language",
             "age_unit": "years",
-            "location_value": "Germany, Heidelberg"
+            "location_value": "Germany"
         },
         "socials": {
             "title": "Socials",
