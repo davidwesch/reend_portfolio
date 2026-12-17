@@ -22,7 +22,7 @@ export default function HeroSection() {
         <section style={{ minHeight: '80vh' }} className="relative flex items-center bg-surface-1 overflow-hidden">
             <div className="absolute inset-0 scanline-overlay pointer-events-none" />
             <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-primary/5 blur-3xl" />
-            <div className="container mx-auto px-6 relative z-10 ">
+            <div className="container mx-auto px-6 relative z-10 py-16">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-24 w-full h-full relative z-10">
                     <div className="flex-1">
                         <div className="flex flex-wrap gap-2 mb-4">
