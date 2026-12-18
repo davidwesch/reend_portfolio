@@ -38,7 +38,7 @@ h6 {
   }
 
   .body-text {
-    @apply text-sm text-muted-foreground leading-relaxed mb-4;
+    @apply text-sm text-muted-foreground leading-relaxed mb-4 whitespace-pre-line;
   }
 
   .badge-text {

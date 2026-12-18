@@ -7,7 +7,7 @@ export default function FooterComponent() {
     const { t } = useTranslation();
     return (<Footer
         brand="DAVID WESCH Portfolio"
-        tagline="v1.0.0 · MIT License"
+        tagline="v1.1.0 · MIT License"
         copyright="© 2026 David Wesch. All rights reserved."
     >
         <FooterColumn title={t("footer-columns.social_media")}>
